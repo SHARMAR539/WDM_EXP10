@@ -27,4 +27,12 @@
 
 ### Output:
 
+<img width="1242" height="637" alt="image" src="https://github.com/user-attachments/assets/812874c8-88f0-4b34-8ffb-02860d36685c" />
+
+<img width="1140" height="661" alt="image" src="https://github.com/user-attachments/assets/95a729cd-889d-4d16-89da-7ccfa59604af" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d6d85104-5bdb-400e-812f-ffb381de03fc" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0db9821e-1a2d-46cd-ae77-b3c379f29c1f" />
+
 ### Result:
